@@ -1,2 +1,9 @@
 Welcome to the Autochat wiki!
-2017年11月26日 项目开始
+1. Select the Solution Type
+
+    | solution type | description |
+    | :-------------- | :------------ |
+    | Driven Modal | For calculating the mode-based S-parameters |
+    
+2. Set Up the Drawing Region
+3. Coordinate System Settings
