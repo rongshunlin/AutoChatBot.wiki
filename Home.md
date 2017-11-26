@@ -8,7 +8,7 @@ Welcome to the Autochat wiki!
     | :-------------- | :------------ |
     | Driven Modal | For calculating the mode-based S-parameters |
 
-| Tables        | Are           | Cool  |
+| Tables        | Are           | 
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
