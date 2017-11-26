@@ -7,7 +7,7 @@ Welcome to the Autochat wiki!
 
 1. Select the Solution Type
 
-    | solution type | description |
+    | 时间 | 项目计划 |
     | :-------------- | :------------ |
     | Driven Modal | For calculating the mode-based S-parameters |
 
