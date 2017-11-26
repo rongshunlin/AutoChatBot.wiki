@@ -9,7 +9,7 @@ Welcome to the Autochat wiki!
     | Driven Modal | For calculating the mode-based S-parameters |
 
 | Tables        | Are           | 
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| ------------- |:-------------:| 
+| col 3 is      | right-aligned | 
+| col 2 is      | centered      |   
+| zebra stripes | are neat      |
