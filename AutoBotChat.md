@@ -1,4 +1,4 @@
-Welcome to the Autochat wiki!
+Welcome to the AutoBotChat wiki!
 
 | 时间        | 项目进度           | 
 | ------------- |:-------------:| 
